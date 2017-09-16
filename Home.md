@@ -1,6 +1,6 @@
 # Agile Team Wiki
 ## Agile Team Meetings
-- Every Friday before and after our tutorial meeting time. [11:45 to 12:00 and 12:15 to 12:45](https://calendar.google.com/calendar/embed?src=jm1af59fj16di6njl5kv0sd9v4%40group.calendar.google.com&ctz=America/Toronto)
+- Tuesdays from [14:30 to 15:30](https://calendar.google.com/calendar/embed?src=jm1af59fj16di6njl5kv0sd9v4%40group.calendar.google.com&ctz=America/Toronto)
 - Our project [Slack page](https://soen341-groupb.slack.com)
 
 ## Roadmap
