@@ -6,5 +6,5 @@
 ## Roadmap
 ### Sprint #1 - September 22, 2017
 - Create the repository for the classifieds project
-- Setup the website architecture using VueJS, ExpressJS, NodeJS and FireBase
+- Setup the website architecture using VueJS, VuetifyJS and FireBase
 - Have a simple login page for our website
