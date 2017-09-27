@@ -1,5 +1,5 @@
 # Regular Weekly Meeting in Person or by Discord
-* In Person Every Tuesday 2:30pm US Eastern
+* In Person Every Tuesday 2:30pm and every Wednesday at 11:30am US Eastern
 * The general topic of the meeting alternates between planning for the next sprint and splitting tasks.
 * Discord meetings are scheduled in our [Slack page](https://soen341-groupb.slack.com).
 
