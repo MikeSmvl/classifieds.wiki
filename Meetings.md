@@ -4,7 +4,7 @@
 * Discord meetings are scheduled in our [Slack page](https://soen341-groupb.slack.com).
 
 # Past Meeting Notes
-* September 15, 2017 Topics: Environment and landing page
+* [September 15, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_09_15) Topics: Environment and landing page
 * [September 19, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_09_19) Topics: Database, frameworks and local tests
 * [September 22, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_09_22) Topics: Features and task separation
 * [September 27, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_09_27) Topics: Issues, database and account creation
