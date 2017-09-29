@@ -9,10 +9,12 @@
 - Test account creation and login
 - Add basic search feature
 - Make 'post an ad' feature
+- Set up continuous integration( Jenkins Orchestration tool)
 - Deploy the website
 
 ### Sprint #3 - October 20, 2017
 - Update to an advanced search feature
 - Update 'post an ad' feature to have more options for users
 - Add categories for ads
+- Integration CI with Github
 - Fix bugs
