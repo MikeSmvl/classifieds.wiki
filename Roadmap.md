@@ -9,7 +9,7 @@
 - Test account creation and login
 - Add basic search feature
 - Make 'post an ad' feature
-- Set up continuous integration( Jenkins Orchestration tool)
+- Set up continuous integration (Travis CI)
 - Deploy the website
 
 ### Sprint #3 - October 20, 2017
