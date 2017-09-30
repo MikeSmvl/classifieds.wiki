@@ -19,9 +19,9 @@ Join us!
 
 This [Slack](https://soen341-groupb.slack.com) page contains a complete archive of our collaboration and helps us stay connected at all times to keep progressing towards our weekly goals.
 
-* _Discord Server_
+* __Discord Server__
 
-This [Discord](https://discord.gg/mjXmDWB) server will be used to hold meetings when we are not available to meet in person. All of the meetings held in the server will be also documented in the [meetings](Meetings) section.
+This [Discord](https://discord.gg/mjXmDWB) server will be used to hold meetings when we are not available to meet in person. All of the meetings held in the server will be also documented in the meetings page.
 
 * __Meetings__
 
