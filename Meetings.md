@@ -1,5 +1,5 @@
 # Regular Weekly Meeting in Person or by Discord
-* Three in person meetings every week that are planned on slack.
+* In person meetings every week that are planned depending on everyone's schedules.
 * The general topic of the meeting alternates between planning for the next sprint and splitting tasks.
 * Discord meetings are scheduled in our [Slack page](https://soen341-groupb.slack.com).
 
