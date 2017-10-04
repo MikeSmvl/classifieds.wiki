@@ -17,4 +17,5 @@
 - Update 'post an ad' feature to have more options for users
 - Add categories for ads
 - Integration CI with Github
-- Fix bugs
+- Fix bugs 
+  1. [Home page logged in bug](https://github.com/MikeSmvl/classifieds/issues/51) 
