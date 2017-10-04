@@ -7,7 +7,7 @@ The following method will be our way of mapping the Agile components to GitHub i
 
 | Agile  | GitHub |
 | ------------- | ------------- |
-| User Stories | Issues  |
+| [User Stories](User-Stories) | [Issues](https://github.com/MikeSmvl/classifieds/issues)  |
 | Sprint  | Milestone  |
 | Global Backlog  | Open, Unmilestoned and Unassigned Issues  |
 | Sprint Backlog | Open, Milestoned and Unassigned Issues  |
