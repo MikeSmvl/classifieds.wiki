@@ -3,4 +3,5 @@
 * [[Roadmap]]
 * [[Meetings]]
 * [[User Stories]]
+* [[Hosting on DigitalOcean]]
 
