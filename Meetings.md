@@ -10,4 +10,6 @@
 * [September 25, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_09_25) Topics: Account creation design, Vue.js learning
 * [September 27, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_09_27) Topics: Issues, database and account creation
 * [September 28, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_09_22) Topics: Vuetify.js grid list component
-* [September 29, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_09_29) Topics: Coding the 'Posting an ad' feature, search algorithm 
+* [September 29, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_09_29) Topics: Coding the 'Posting an ad' feature, search algorithm
+* [October 2, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_10_02) Topics: Category search, Bug on home page, Deploy site on server
+* [October 3, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_10_03) Topics: Testing with Travis, use labels, update user stories page
