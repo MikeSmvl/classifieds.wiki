@@ -5,8 +5,16 @@ User Stories
 
 [User Story #1](https://github.com/MikeSmvl/classifieds/milestone/1)
 --------
-I would like to allow users to register and sign into the system, they should do it simply with an email. I am concerned about the security of their passwords, so we need to come up with a way to store  passwords securely on the database and some requirements to enforce medium to strong passwords. 
+I would like to allow users to register and sign into the system, they should do it simply with an email. I am concerned about the security of their passwords, so we need to come up with a way to store passwords securely on the database and some requirements to enforce medium to strong passwords. 
 
 User Story #2
 --------
 I want the system to allow any user to browse classified items with ease. I believe that creating a hierarchy of categories and subcategories can solve this. A proper hierarchy should have more than 2 levels. For example, I like "Guitars", they should be a sub-category of items under a main category, which could be named something like "Musical Instruments". However, there are many sorts of guitars which should be separated to facilitate browsing, like "Acoustic Guitars" and "Electric Guitars". 
+
+User Story #3
+--------
+I would like to see my postings when accessing my account information page. I believe that a list of all my ads linked to their pages will help solve this. A good list should have the title of the ad, be ordered by the date posted and only show the active listings. All posts that have been deleted should no longer show on the page.
+
+User Story #4
+--------
+I want the "post an ad" feature to have more options for users to select from. I am sure that an option for price, phone number and email will be sufficient to have a complete posting component. 
