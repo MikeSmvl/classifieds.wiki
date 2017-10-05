@@ -75,3 +75,4 @@ ns3.digitalocean.com
 3. **Add the domain in the Networking section in DigitalOcean**
 4. **Create an A Record** that directs to your server's IP address
 5. **Create a CNAME** that directs www.yoursite.com to yoursite.com
+![DNS Records](blob:https://imgur.com/4c1209a2-81d3-4fda-b0bf-9ba74aaeed2b)
