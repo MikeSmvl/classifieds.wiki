@@ -18,3 +18,7 @@ I would like to see my postings when accessing my account information page. I be
 User Story #4
 --------
 I want the "post an ad" feature to have more options for users to select from. I am sure that an option for price, phone number and email will be sufficient to have a complete posting component. 
+
+User Story #5
+--------
+As a new user, I want better validating for signing up and signing in to assure that I use more secure passwords. 
