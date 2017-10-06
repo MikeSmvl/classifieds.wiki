@@ -14,8 +14,7 @@
 
 ### Sprint #3 - October 20, 2017
 - Update to an advanced search feature
-- Update 'post an ad' feature to have more options for users
+- Update 'post an ad' feature to have more options for users (categories)
 - Add categories for ads
-- Integration CI with Github
-- Fix bugs 
-  1. [Home page logged in bug](https://github.com/MikeSmvl/classifieds/issues/51) 
+- Automate build deployment on DigitalOcean server
+- Fix search bug
