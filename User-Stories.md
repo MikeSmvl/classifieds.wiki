@@ -11,7 +11,7 @@ I would like to allow users to register and sign into the system, they should do
 --------
 I want the system to allow any user to browse classified items with ease. I believe that creating a hierarchy of categories and subcategories can solve this. A proper hierarchy should have more than 2 levels. For example, I like "Guitars", they should be a sub-category of items under a main category, which could be named something like "Musical Instruments". However, there are many sorts of guitars which should be separated to facilitate browsing, like "Acoustic Guitars" and "Electric Guitars".
 
-User Story #3
+[User Story #3](https://github.com/MikeSmvl/classifieds/milestone/6)
 --------
 I would like to see my postings when accessing my account information page. I believe that a list of all my ads linked to their pages will help solve this. A good list should have the title of the ad, be ordered by the date posted and only show the active listings. All posts that have been deleted should no longer show on the page.
 
