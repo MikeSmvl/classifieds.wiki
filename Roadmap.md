@@ -5,12 +5,12 @@
 - Have a simple landing page for our website
 
 ### Sprint #2 - October 6, 2017
-- Link the database to the project
-- Test account creation and login
-- Add basic search feature
-- Make 'post an ad' feature
-- Set up continuous integration (Travis CI)
-- Deploy the website
+- [Link the database to the project](https://github.com/MikeSmvl/classifieds/issues/13)
+- [Test account creation and login](https://github.com/MikeSmvl/classifieds/issues/15)
+- [Add basic search feature](https://github.com/MikeSmvl/classifieds/issues/24)
+- [Make 'post an ad' feature](https://github.com/MikeSmvl/classifieds/pull/49)
+- [Set up continuous integration (Travis CI)](https://github.com/MikeSmvl/classifieds/issues/46)
+- [Deploy the website](https://github.com/MikeSmvl/classifieds/wiki/Hosting-on-DigitalOcean)
 
 ### Sprint #3 - October 20, 2017
 - Update to an advanced search feature
