@@ -4,7 +4,7 @@
 - Setup the website architecture using VueJS, VuetifyJS and FireBase
 - Have a simple landing page for our website
 
-### Sprint #2 - October 6, 2017
+### [Sprint #2 - October 6, 2017](https://github.com/MikeSmvl/classifieds/milestone/1?closed=1)
 - [Link the database to the project](https://github.com/MikeSmvl/classifieds/issues/13)
 - [Test account creation and login](https://github.com/MikeSmvl/classifieds/issues/15)
 - [Add basic search feature](https://github.com/MikeSmvl/classifieds/issues/24)
