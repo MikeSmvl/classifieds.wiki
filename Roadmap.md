@@ -12,7 +12,7 @@
 - [Set up continuous integration (Travis CI)](https://github.com/MikeSmvl/classifieds/issues/46)
 - [Deploy the website](https://github.com/MikeSmvl/classifieds/wiki/Hosting-on-DigitalOcean)
 
-### Sprint #3 - October 20, 2017
+### [Sprint #3 - October 20, 2017](https://github.com/MikeSmvl/classifieds/milestone/6)
 - Update to an advanced search feature
 - Update 'post an ad' feature to have more options for users (categories)
 - Add categories for ads
