@@ -13,4 +13,4 @@
 * [September 29, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_09_29) Topics: Coding the 'Posting an ad' feature, search algorithm
 * [October 2, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_10_02) Topics: Category search, Bug on home page, Deploy site on server
 * [October 3, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_10_03) Topics: Testing with Travis, use labels, update user stories page
-* [October 11, 2017] (https://github.com/MikeSmvl/classifieds/wiki/2017_10_11) Topics: Presentation, labels reduction and users stories page
+* [October 11, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_10_11) Topics: Presentation, labels reduction and users stories page
