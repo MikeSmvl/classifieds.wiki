@@ -1,5 +1,5 @@
 ## Roadmap
-### Sprint #1 - September 22, 2017
+### [Sprint #1 - September 22, 2017](https://medium.com/@oleg.agapov/basic-single-page-application-using-vue-js-and-firebase-part-1-9e4c0c11a228)
 - Create the repository for the classifieds project
 - Setup the website architecture using VueJS, VuetifyJS and FireBase
 - Have a simple landing page for our website
