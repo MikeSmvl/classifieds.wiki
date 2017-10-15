@@ -29,4 +29,20 @@ editing...
 
 
 
+# Categories and SubCategories
+
+The list of categories and subcategories is defined in a json file name "category.response.json" located at the src folder.
+
+The json file contains a list of category objects, with the category object containing following attributes:
+* key - as an identifier
+* name - as a label displayed on the page
+* subcategories - a list of category objects as child elements.
+The file is loaded synchronously through the "require" api and cached in the application. Any changes in the file, the node js application has to be restarted or the signin user has to reconnect, to reload the json file.
+
+The methods filterSubCategories and getCategories in the action layer are used to manipulate the JSON object into a list suitable for the presentation in the component vue.
+
+
+
+
+
 
