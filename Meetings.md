@@ -15,3 +15,4 @@
 * [October 3, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_10_03) Topics: Testing with Travis, use labels, update user stories page
 * [October 5, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_10_05) Topics: Creating New Issues, Updating user stories, Adding story points
 * [October 11, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_10_11) Topics: Presentation, labels reduction and users stories page
+* [October 13, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_10_11) Topics: Categories, Design Layout and TA review for Sprint 3
