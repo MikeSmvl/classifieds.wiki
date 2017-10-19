@@ -18,3 +18,8 @@
 - Add categories for ads
 - Automate build deployment on DigitalOcean server
 - Fix search bug
+
+### [Sprint #4 - November 3, 2017](https://github.com/MikeSmvl/classifieds/milestone/7)
+- Add a footer for the website
+- Display more account information in user's profile page
+- Let users upload pictures instead of strictly using links
