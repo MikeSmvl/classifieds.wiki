@@ -21,8 +21,8 @@ As a user who will post ads, I want the "post an ad" feature to have more option
 
 User Story #5 _(Validating Sign Up/In)_
 --------
-As a new user, I want better validating for signing up and signing in to assure that I use more secure passwords. 
+As a new user, I want better validating for signing up and signing in to assure that I use more secure passwords. In other words, the password length must be at least 6 characters long and should have a number and a capital letter.
 
 User Story #6 _(Local Images)_
 --------
-As a user who makes ads, I want to be able to upload an image locally.
+As a user who makes ads, I want to be able to upload an image locally for my ad.
