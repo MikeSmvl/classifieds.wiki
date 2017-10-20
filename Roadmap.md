@@ -15,9 +15,9 @@
 ### [Sprint #3 - October 20, 2017](https://github.com/MikeSmvl/classifieds/milestone/6)
 - [Update to an advanced search feature](https://github.com/MikeSmvl/classifieds/commit/e8c109b328bcfdb77efebf3b6ed20dbe07c8c05b)
 - [Update 'post an ad' feature to have more options for users](https://github.com/MikeSmvl/classifieds/issues/52) (categories)
-- Add categories for ads
+- [Add categories for ads](https://github.com/MikeSmvl/classifieds/issues/52)
 - Automate build deployment on DigitalOcean server
-- Fix search bug
+- [Fix search bug](https://github.com/MikeSmvl/classifieds/issues/53)
 
 ### [Sprint #4 - November 3, 2017](https://github.com/MikeSmvl/classifieds/milestone/7)
 - Add a footer for the website
