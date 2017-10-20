@@ -1,7 +1,7 @@
 ##### Quick Access
 * [[Home]]
 * [[Roadmap]]
-* [[Burn Down Chart]]
+* [[Burn Down Charts]]
 * [[Meetings]]
 * [[User Stories]]
 * [[Hosting on DigitalOcean]]
