@@ -14,7 +14,7 @@
 
 ### [Sprint #3 - October 20, 2017](https://github.com/MikeSmvl/classifieds/milestone/6)
 - [Update to an advanced search feature](https://github.com/MikeSmvl/classifieds/commit/e8c109b328bcfdb77efebf3b6ed20dbe07c8c05b)
-- Update 'post an ad' feature to have more options for users (categories)
+- [Update 'post an ad' feature to have more options for users](https://github.com/MikeSmvl/classifieds/issues/52) (categories)
 - Add categories for ads
 - Automate build deployment on DigitalOcean server
 - Fix search bug
