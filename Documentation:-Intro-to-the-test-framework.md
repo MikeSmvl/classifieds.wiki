@@ -31,3 +31,5 @@ Example:
 2. Testing actions and mutations layers
 3. Testing the Vue components
 
+Reference link:
+https://vuex.vuejs.org/en/testing.html
