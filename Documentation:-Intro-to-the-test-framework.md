@@ -6,21 +6,22 @@ The application uses the Mocha and Chai for the unit testing.
 
 Since the information available online relating to the Mocha and Chai are difficult to digest, this page has been created to provide an overview of the framework and help get started quickly.
 
-Adding the Mocha and Chai module
+## Adding the Mocha and Chai module
 
 Run the following command :/> npm install --save-dev mocha chai
 
 This command will download and install the desired module from the npm packages and update the package.json file for the dependencies version.
 
-Package structure
+## Package structure
 
-The package is structured as follows: build, config, node_modules, src, static and test. The only ones which are important for this tutorial are src, which will hold our application code, and test.
+The package is structured as follows: **build**, **config**, **node_modules**, **src**, **static **and **test**. The only ones which are important for this tutorial are **src**, which will hold our application code, and **test**.
 
 Modify the package.json file, scripts section and add the following code:
 
-"test": "mocha test/**/*.spec.js --recursive"
+_**"test": "mocha test/**/*.spec.js --recursive"**_
 
 This command tells mocha to look in the test directory and recursively for any file with a .spec.js extension.
 
-To run the test, use the following command :/>  npm run test
+## Running the test
+To run the test, use the following command :/>  _**npm run test**_
 
