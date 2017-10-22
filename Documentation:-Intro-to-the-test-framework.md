@@ -25,3 +25,9 @@ This command tells mocha to look in the test directory and recursively for any f
 ## Running the test
 To run the test, use the following command :/>  _**npm run test**_
 
+Different layers of testing will be performed and some of them are a real challenge.
+Example:
+1. Testing firebase connection
+2. Testing actions and mutations layers
+3. Testing the Vue components
+
