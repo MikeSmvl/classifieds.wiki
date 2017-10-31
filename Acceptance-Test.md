@@ -1,0 +1,1 @@
+* Acceptance Test for user story #1
