@@ -5,4 +5,5 @@
 * [[Meetings]]
 * [[User Stories]]
 * [[Hosting on DigitalOcean]]
+* [[Acceptance Test]]
 
