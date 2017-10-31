@@ -20,4 +20,5 @@
 * [October 19, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_10_19) Topics: search bar algorithms and implementation
 * [October 20, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_10_20) Topics: Unit Testing, Burn Down Chart, New Features
 * [October 27, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_10_27) Topics: Unit Testing, Burn Down Chart
+* [October 30, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_10_31) Topics: Writing unit testing
 
