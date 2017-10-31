@@ -23,5 +23,5 @@
 - Add a footer for the website
 - Display more account information in user's profile page
 - Let users upload pictures instead of strictly using links
-- Implement Unit Testing to the code
+- [Implement Unit Testing to the code](https://github.com/MikeSmvl/classifieds/wiki/Acceptance-Test)
 - Include a Burn Down Chart
