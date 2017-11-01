@@ -25,11 +25,22 @@ This command tells mocha to look in the test directory and recursively for any f
 ## Running the test
 To run the test, use the following command :/>  _**npm run test**_
 
-Different layers of testing will be performed and some of them are a real challenge.
+Different layers of testing can be performed and some of them are a real challenge.
 Example:
 1. Testing firebase connection
 2. Testing actions and mutations layers
 3. Testing the Vue components
+
+Our business logic lies in the actions layer, as a result most of our unit testing is based on this class. Our testcases focus mostly on 3 components of the application.
+
+1. User component
+2. Ad component
+3. Category component
+
+Most of our api uses promises to perfom actions to the database and data manipulation. Mocha needs to be adapted to handle promises and be able to test the return results.
+
+For our testing, the "chai-as-promise" module has been integrated and to handle asynchronous calls the "done", anonymous function must be used for testing otherwise the unit test hangs and do not pass through the callback.
+
 
 Reference link:
 https://vuex.vuejs.org/en/testing.html
