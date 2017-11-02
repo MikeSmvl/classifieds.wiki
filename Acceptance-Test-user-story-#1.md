@@ -2,6 +2,7 @@
 
 | Test Case | Register  |
 | Pre Condition | functional website |
+| ------------- | ------------- |
 | Steps | Expected Result | Actual Result |
 | click on register button to navigate to registration page | navigates to register pages | as expected |
 | enter credentials that are not already in the database and press on register button | credentials will be entered into the database | as expected |
