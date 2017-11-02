@@ -20,9 +20,9 @@
 - [Fix search bug](https://github.com/MikeSmvl/classifieds/issues/53)
 
 ### [Sprint #4 - November 3, 2017](https://github.com/MikeSmvl/classifieds/milestone/7)
-- Add a footer for the website
+- [Add a footer for the website](https://github.com/MikeSmvl/classifieds/commit/b90160fbefe4a535d3aa24813860f9b61545bba8)
 - Display more account information in user's profile page
-- Let users upload pictures instead of strictly using links
-- Implement Unit Testing to the code
+- [Let users upload pictures instead of strictly using links](https://github.com/MikeSmvl/classifieds/pull/66)
+- [Implement Unit Testing to the code](https://github.com/MikeSmvl/classifieds/pull/63)
 - [Acceptance test](https://github.com/MikeSmvl/classifieds/wiki/Acceptance-Test)
-- Include a Burn Down Chart
+- [Include a Burn Down Chart](https://github.com/MikeSmvl/classifieds/wiki/Burn-Down-Charts)
