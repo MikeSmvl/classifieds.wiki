@@ -19,7 +19,7 @@ As a returning user, I would like to see my postings when accessing my account i
 --------
 As a user who will post ads, I want the "post an ad" feature to have more options for users to select from. I am sure that an option for price, phone number and email will be sufficient to have a more complete posting component. 
 
-User Story #5 _(Validating Sign Up/In)_
+[User Story #5](https://github.com/MikeSmvl/classifieds/issues/58) _(Validating Sign Up/In)_
 --------
 As a new user, I want better validating for signing up and signing in to assure that I use more secure passwords. In other words, the password length must be at least 6 characters long and should have a number and a capital letter.
 
