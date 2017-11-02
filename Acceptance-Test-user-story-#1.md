@@ -9,7 +9,7 @@
 
 ## Acceptance test #2
 
-| Test case | password |  |
+| Test case | password strength |  |
 | :---:         |     :---:      |     :---:    |
 | **Precondition**  | **register functionality**     |   |
 | **Steps** | **Expected Result**     | **Actual Result**    |
