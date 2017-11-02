@@ -8,8 +8,8 @@
 | enter credentials that are not already in the database and press on register button | credentials will be entered into the database | as expected |
 
 
-| Agile  | GitHub |
-| ------------- | ------------- |
+| Test Case  | Register |
+| Pre condition | functional website |
 | [User Stories](User-Stories) | [Issues](https://github.com/MikeSmvl/classifieds/issues)  |
 | [Sprint](Roadmap)  | [Milestones](https://github.com/MikeSmvl/classifieds/milestones)  |
 | Global Backlog  | Open, Unmilestoned and Unassigned Issues  |
