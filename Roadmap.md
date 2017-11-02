@@ -26,3 +26,10 @@
 - [Implement Unit Testing to the code](https://github.com/MikeSmvl/classifieds/pull/63)
 - [Acceptance test](https://github.com/MikeSmvl/classifieds/wiki/Acceptance-Test)
 - [Include a Burn Down Chart](https://github.com/MikeSmvl/classifieds/wiki/Burn-Down-Charts)
+- Enforce a coding style
+
+### [Sprint #5 - November 17, 2017](https://github.com/MikeSmvl/classifieds/milestone/8)
+- Users have the ability to delete their ads
+- More unit tests for different components
+- Refactoring of code
+- Improve coding style
