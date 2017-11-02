@@ -24,3 +24,12 @@
 | **Steps** | **Expected Result**     | **Actual Result**    |
 |   1. click on sign in button to navigate to the sign in page   | navigates to sign in pages  | as expected |
 |   2. enter credentials that are registered already in the database and press on sign in button   | credential will be entered into the website  | as expected |
+
+## Acceptance test #4
+
+| Test case | sign out |  |
+| :---:         |     :---:      |     :---:    |
+| **Precondition**  | **User is signed in**     |   |
+| **Steps** | **Expected Result**     | **Actual Result**    |
+|   1. click on sign out button to navigate to the sign-out homepage   | navigates to sign-out homepages  | as expected |
+
