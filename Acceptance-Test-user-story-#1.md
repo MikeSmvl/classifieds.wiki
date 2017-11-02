@@ -1,8 +1,8 @@
 ## Acceptance test
 
-| Agile  | GitHub |
-| ------------- | ------------- |
-| [User Stories](User-Stories) | [Issues](https://github.com/MikeSmvl/classifieds/issues)  |
-| [Sprint](Roadmap)  | [Milestones](https://github.com/MikeSmvl/classifieds/milestones)  |
-| Global Backlog  | Open, Unmilestoned and Unassigned Issues  |
-| Sprint Backlog | Open, Milestoned and Unassigned Issues  |
+| Test Case : Register  |
+| Pre Condition : functional website |
+| Steps | Expected Result | Actual Result |
+| click on register button to navigate to registration page | navigates to register pages | as expected |
+|  |  |  |
+|  |  |  |
