@@ -9,7 +9,7 @@
 
 ## Acceptance test #2
 
-| Test case | scripted |  |
+| Test case | scripts |  |
 | :---:         |     :---:      |     :---:    |
 | **Precondition**  | **post an ads**     |   |
 | **Steps** | **Expected Result**     | **Actual Result**    |
