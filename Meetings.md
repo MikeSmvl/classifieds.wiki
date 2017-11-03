@@ -22,4 +22,5 @@
 * [October 27, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_10_27) Topics: Unit Testing, Burn Down Chart
 * [October 31, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_10_31) Topics: Writing unit testing
 * [November 01, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_11_01) Topics : Unit test and Acceptance test
+* [November 02, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_11_02) Topics: Burn Down Chart for Sprint 4, Planning for Sprint 5
 
