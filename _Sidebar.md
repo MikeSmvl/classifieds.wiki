@@ -6,4 +6,5 @@
 * [[User Stories]]
 * [[Hosting on DigitalOcean]]
 * [[Acceptance Test]]
+* [[Coding Style Sheet]]
 
