@@ -1,25 +1,18 @@
 ## Acceptance test #1
 
-| Test case | post ads |  |
-| :---:         |     :---:      |     :---:    |
-| **Precondition**  | **logged in**     |   |
-| **Steps** | **Expected Result**     | **Actual Result**    |
-|   1. click on post ads button to navigate to the page ads page   | navigates to post ads pages  | as expected |
-|   2. enter valid information about an item and post it.  | valid item is stored in the database and it is displayed on website  | as expected |
-
-## Acceptance test #2
-
-| Test case | scripts |  |
+| Test case | post ads feature |  |
 | :---:         |     :---:      |     :---:    |
 | **Precondition**  | **post an ads**     |   |
 | **Steps** | **Expected Result**     | **Actual Result**    |
-|  1. A user cannot enter script as into the post ads form for the website security measures  | no scripts should be allowed  | as expected |
+|   1. the user can select category and subcategory for his items to post   | Item is stored in the appropriate category in the database  | as expected |
 
-## Acceptance test #3
+## Acceptance test #2
 
-| Test case | profile display |  |
+| Test case | upload Image |  |
 | :---:         |     :---:      |     :---:    |
-| **Precondition**  | **valid registration**     |   |
+| **Precondition**  | **post an ads**     |   |
 | **Steps** | **Expected Result**     | **Actual Result**    |
-|   1. when clicked on my profile, the user navigates to his profile and see his information  | navigates to his profile pages  | as expected |
+|  1. The user can now upload an image from his computer instead of a link from another website  | image is uploaded to our database  | as expected |
+
+
 
