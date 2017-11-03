@@ -1,26 +1,25 @@
 ## Acceptance test #1
 
-| Test case | registration |  |
+| Test case | post ads |  |
 | :---:         |     :---:      |     :---:    |
-| **Precondition**  | **functional website**     |   |
+| **Precondition**  | **logged in**     |   |
 | **Steps** | **Expected Result**     | **Actual Result**    |
-|   1. click on register button to navigate to the registration page   | navigates to register pages  | as expected |
-|   2. enter credentials that are not already in the database and press on register button   | credential will be entered into the database  | as expected |
+|   1. click on post ads button to navigate to the page ads page   | navigates to post ads pages  | as expected |
+|   2. enter valid information about an item and post it.  | valid item is stored in the database and it is displayed on website  | as expected |
 
 ## Acceptance test #2
 
-| Test case | password strength |  |
+| Test case | scripted |  |
 | :---:         |     :---:      |     :---:    |
-| **Precondition**  | **register functionality**     |   |
+| **Precondition**  | **post an ads**     |   |
 | **Steps** | **Expected Result**     | **Actual Result**    |
-|   1. choose a password that is 8 characters long, with one uppercase, one lower case, one number and one special character.  | if the user enters a valid password, the registered account should be store in our database  | as expected |
-|   2. A password meter will show the strength of the password.  | the meter will show the strength of the password according to criteria  | as expected |
+|  1. A user cannot enter script as into the post ads form for the website security measures  | no scripts should be allowed  | as expected |
 
 ## Acceptance test #3
 
-| Test case | sign in |  |
+| Test case | profile display |  |
 | :---:         |     :---:      |     :---:    |
-| **Precondition**  | **functional website**     |   |
+| **Precondition**  | **valid registration**     |   |
 | **Steps** | **Expected Result**     | **Actual Result**    |
-|   1. click on sign in button to navigate to the sign in page   | navigates to sign in pages  | as expected |
-|   2. enter credentials that are registered already in the database and press on sign in button   | credential will be entered into the website  | as expected |
+|   1. when clicked on my profile, the user navigates to his profile and see his information  | navigates to his profile pages  | as expected |
+
