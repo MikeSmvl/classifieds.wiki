@@ -1,6 +1,6 @@
 # Architecture
 
-## State Management Pattern
+### State Management Pattern
 Our application uses Vuex, a state management pattern, to maintain a centralized store for all the components in the application. It is based on the concept of one-way data flow.
 
 ### One-way data flow
