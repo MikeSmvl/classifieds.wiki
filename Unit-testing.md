@@ -41,6 +41,14 @@ Most of our api uses promises to perfom actions to the database and data manipul
 
 For our testing, the "chai-as-promise" module has been integrated and to handle asynchronous calls the "done", anonymous function must be used for testing otherwise the unit test hangs and do not pass through the callback.
 
+The testsuite page "actions.suite.spec.js" contains all the components testcases which are loaded before running the testcases.
+
+1. actions.category.spec.js - for testing the category feature
+2. actions.user.spec.js - for testing the user authentication feature
+3. actions.getters.spec.js - for testing the getters layers
+4. actions.ad.spec.js - for testing the ad feature
+
+Note: A "process.exit()" has been added in the testsuite to handle an issue in the firebase server database api which does not release the persistent connection once a connection is made to the default database.
 
 Reference link:
 https://vuex.vuejs.org/en/testing.html
