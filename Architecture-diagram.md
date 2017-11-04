@@ -14,5 +14,8 @@ The diagram below provides an architectural view of VuEx that has been applied t
 
 <img src="https://vuex.vuejs.org/en/images/vuex.png" width="300" height="250">
 
+More details about VuEx can be referenced from the [VuEX](https://vuex.vuejs.org/en/intro.html) website.
+
+
 ### Block architecture
 
