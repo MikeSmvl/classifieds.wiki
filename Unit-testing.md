@@ -42,10 +42,13 @@ Our business logic lies in the actions layer, as a result most of our unit testi
 ## Issues #1: Testing promises
 Most of our api uses promises to perfom actions to the database and data manipulation. Mocha needs to be adapted to handle promises and be able to test the return results.
 
+### Solution
 For our testing, the "chai-as-promise" module has been integrated and to handle asynchronous calls the "done", anonymous function must be used for testing otherwise the unit test hangs and do not pass through the callback.
 
 ## Issues #2: Adding a test suite to handle all the tests
-The testsuite page "actions.suite.spec.js" contains all the components testcases which are loaded before running the testcases.
+
+### Solution
+A testsuite page "actions.suite.spec.js" contains all the components testcases which are loaded before running the testcases.
 
 1. actions.category.spec.js - for testing the category feature
 2. actions.user.spec.js - for testing the user authentication feature
@@ -53,6 +56,8 @@ The testsuite page "actions.suite.spec.js" contains all the components testcases
 4. actions.ad.spec.js - for testing the ad feature
 
 ## Issues #3: Firebase server hangs
+
+### Solution
 A "process.exit()" has been added in the testsuite to handle an issue in the firebase server database api which does not release the persistent connection once a connection is made to the default database.
 
 Reference link:
