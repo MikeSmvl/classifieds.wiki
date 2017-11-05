@@ -19,3 +19,5 @@ More details about VuEx can be referenced from the [VuEX](https://vuex.vuejs.org
 
 ### Block architecture
 
+<img src="https://github.com/MikeSmvl/classifieds/blob/master/classifieds_architecture_diagram.png" width="300" height="250">
+
