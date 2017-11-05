@@ -7,4 +7,5 @@
 * [[Hosting on DigitalOcean]]
 * [[Acceptance Test]]
 * [[Coding Style Sheet]]
-
+* [[Application Architecture]]
+* [[Unit Testing]]
