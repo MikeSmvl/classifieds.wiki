@@ -37,9 +37,10 @@ The main modules of our application are:
 3. Router - modules for controlling the routing of pages.
 4. VuEx container - controlling the actions, mutations, state and getters modules.
 
+### Reference material
 Our application is build using the module bundler webpack (see [Webpack](https://webpack.js.org/concepts/) for more details)
 
 The dependencies for the module is listed from the "package.json" file.
 
-The diagram has been drawn using the "draw.io" online editor and data file "classifieds_architecture_diagram.xml" is located at the root of the master branch.
+The diagram has been drawn using the "[Draw.io](https://www.draw.io/)" online editor and data file "[Classified Architecture Data File](https://github.com/MikeSmvl/classifieds/blob/master/classifieds_architecture_diagram.xml)" is located at the root of the master branch.
 
