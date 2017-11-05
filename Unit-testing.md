@@ -1,4 +1,4 @@
-# Unit testing [Draft mode]
+# Unit testing
 
 The application uses the Mocha and Chai for the unit testing. 
 - Mocha is a testing framework for JavaScript.
