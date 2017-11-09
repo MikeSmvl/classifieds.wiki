@@ -19,10 +19,10 @@ As a returning user, I would like to see my postings when accessing my account i
 --------
 As a user who will post ads, I want the "post an ad" feature to have more options for users to select from. I am sure that an option for the price, phone number, and email will be sufficient to have a complete posting component. Furthermore, any scripts cannot be used as ads. (ie: Injection) This is for security purpose of our website. 
 
-[User Story #5](https://github.com/MikeSmvl/classifieds/issues/58) _(Validating Sign Up/In and search items)_
+[User Story #5](https://github.com/MikeSmvl/classifieds/issues/58) _(browsing category and search items)_
 --------
-As a new user, I want better validation for sign up and sign in. Nonetheless, I want to be able to search for a specific item on the website if the item is available. It should filter all the items and shows only the search items and return nothing if the items is not available.
+As a user, I should be able to look for an item that is specific to a category. As an example, if I put music instruments and guitar as the subcategory, I should see guitar only. Nonetheless, I want to be able to search for a specific item on the website if the item is available. It should filter all the items and shows only the search items and return nothing if the item is not available.
 
-[User Story #6](https://github.com/MikeSmvl/classifieds/issues/67) _(Local Images)_
+[User Story #6](https://github.com/MikeSmvl/classifieds/issues/67) _(chat with seller and removal of items)_
 --------
-As a user who makes ads, I want to be able to upload an image locally for my ad.
+As a user, I should be able to contact the sellers through the website. Nonetheless, if both agreed to buy and sell the item, the seller should have the option to remove the item from his list. Thus, the item should be removed from the website and from the database. 
