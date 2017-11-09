@@ -8,6 +8,14 @@
 
 ## Acceptance test #2
 
+| Test case | scripts |  |
+| :---:         |     :---:      |     :---:    |
+| **Precondition**  | **post an ads**     |   |
+| **Steps** | **Expected Result**     | **Actual Result**    |
+|  1. A user cannot enter script as into the post ads form for the website security measures  | no scripts should be allowed  | as expected |
+
+## Acceptance test #3
+
 | Test case | upload Image |  |
 | :---:         |     :---:      |     :---:    |
 | **Precondition**  | **post an ads**     |   |
