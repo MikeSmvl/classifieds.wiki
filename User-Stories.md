@@ -3,13 +3,13 @@ User Stories
 * A [user story](http://searchsoftwarequality.techtarget.com/definition/user-story) is a tool used in Agile software development to capture a description of a software feature from an end-user perspective. The user story describes the type of user, what they want and why. A user story helps to create a simplified description of a requirement.
 * On this page, we have documented our user stories and linked them to our milestones to be able to track their completion. Each user story is assigned to one milestone which can have multiple issues.
 
-[User Story #1](https://github.com/MikeSmvl/classifieds/milestone/1) _(Registration and Sign in)_
+[User Story #1](https://github.com/MikeSmvl/classifieds/milestone/1) _(Registration and Sign in & password strength)_
 --------
-I would like to allow users to register and sign into the system, they should do it simply with an email. I am concerned about the security of their passwords, so we need to come up with a way to store passwords securely on the database and some requirements to enforce medium to strong passwords. 
+I would like to allow users to register and sign into the system, they should do it simply with an email. I am concerned about the security of their passwords, so we need to come up with a way to store passwords securely in the database and some requirements to enforce medium to strong passwords. In other words, the password length must be at least 8 characters long and should have a number and a capital letter. A password meter should be implemented to see the password strength.
 
 [User Story #2](https://github.com/MikeSmvl/classifieds/issues/52) _(Browsing Categories)_
 --------
-I want the system to allow any user to browse classified items with ease. I believe that creating a hierarchy of categories and subcategories can solve this. A proper hierarchy should have more than 2 levels. For example, I like "Guitars", they should be a sub-category of items under a main category, which could be named something like "Musical Instruments". However, there are many sorts of guitars which should be separated to facilitate browsing, like "Acoustic Guitars" and "Electric Guitars".
+I want the system to allow any user to browse classified items with ease. I believe that creating a hierarchy of categories and subcategories can solve this. A proper hierarchy should have more than 2 levels. For example, I like "Guitars", they should be a sub-category of items under the main category, which could be named something like "Musical Instruments". However, there are many sorts of guitars which should be separated to facilitate browsing, like "Acoustic Guitars" and "Electric Guitars".
 
 [User Story #3](https://github.com/MikeSmvl/classifieds/milestone/6) _(Account Information)_
 --------
@@ -17,11 +17,11 @@ As a returning user, I would like to see my postings when accessing my account i
 
 [User Story #4](https://github.com/MikeSmvl/classifieds/milestone/7) _(Ad Posting Options)_
 --------
-As a user who will post ads, I want the "post an ad" feature to have more options for users to select from. I am sure that an option for price, phone number and email will be sufficient to have a more complete posting component. 
+As a user who will post ads, I want the "post an ad" feature to have more options for users to select from. I am sure that an option for the price, phone number, and email will be sufficient to have a complete posting component.
 
-[User Story #5](https://github.com/MikeSmvl/classifieds/issues/58) _(Validating Sign Up/In)_
+[User Story #5](https://github.com/MikeSmvl/classifieds/issues/58) _(Validating Sign Up/In and search items)_
 --------
-As a new user, I want better validating for signing up and signing in to assure that I use more secure passwords. In other words, the password length must be at least 6 characters long and should have a number and a capital letter.
+As a new user, I want better validating for signing up and signing in to assure that I use more secure passwords.  Nonetheless, I want to be able to search for a specific item on the website if the item is available. 
 
 [User Story #6](https://github.com/MikeSmvl/classifieds/issues/67) _(Local Images)_
 --------
