@@ -21,7 +21,7 @@ As a user who will post ads, I want the "post an ad" feature to have more option
 
 [User Story #5](https://github.com/MikeSmvl/classifieds/issues/58) _(Validating Sign Up/In and search items)_
 --------
-As a new user, I want better validating for signing up and signing in to assure that I use more secure passwords.  Nonetheless, I want to be able to search for a specific item on the website if the item is available. 
+As a new user, I want better validation for sign up and sign in. Nonetheless, I want to be able to search for a specific item on the website if the item is available. It should filter all the items and shows only the search items and return nothing if the items is not available.
 
 [User Story #6](https://github.com/MikeSmvl/classifieds/issues/67) _(Local Images)_
 --------
