@@ -15,9 +15,9 @@ I want the system to allow any user to browse classified items with ease. I beli
 --------
 As a returning user, I would like to see my postings when accessing my account information page. I believe that a list of all my ads linked to their pages will help solve this. A good list should have the title of the ad, be ordered by the date posted and only show the active listings. All posts that have been deleted should no longer show on the page.
 
-[User Story #4](https://github.com/MikeSmvl/classifieds/milestone/7) _(Ad Posting Options)_
+[User Story #4](https://github.com/MikeSmvl/classifieds/milestone/7) _(Ad Posting Options & scripts)_
 --------
-As a user who will post ads, I want the "post an ad" feature to have more options for users to select from. I am sure that an option for the price, phone number, and email will be sufficient to have a complete posting component.
+As a user who will post ads, I want the "post an ad" feature to have more options for users to select from. I am sure that an option for the price, phone number, and email will be sufficient to have a complete posting component. Furthermore, any scripts cannot be used as ads. (ie: Injection) This is for security purpose of our website. 
 
 [User Story #5](https://github.com/MikeSmvl/classifieds/issues/58) _(Validating Sign Up/In and search items)_
 --------
