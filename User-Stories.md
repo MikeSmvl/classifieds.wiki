@@ -19,7 +19,7 @@ As a returning user, I would like to see my postings when accessing my account i
 --------
 As a user who will post ads, I want the "post an ad" feature to have more options for users to select from. I am sure that an option for the price, phone number, and email will be sufficient to have a complete posting component. Furthermore, any scripts cannot be used as ads. (ie: Injection) This is for security purpose of our website. 
 
-[User Story #5](https://github.com/MikeSmvl/classifieds/issues/58) _(browsing category and search items)_
+[User Story #5](https://github.com/MikeSmvl/classifieds/issues/58) _(browsing categories and search items)_
 --------
 As a user, I should be able to look for an item that is specific to a category. As an example, if I put music instruments and guitar as the subcategory, I should see guitar only. Nonetheless, I want to be able to search for a specific item on the website if the item is available. It should filter all the items and shows only the search items and return nothing if the item is not available.
 
