@@ -25,10 +25,10 @@ This command tells mocha to look in the test directory and recursively for any f
 To run the test, use the following command :/>  _**npm run test**_
 
 Example of code coverage after we ran our test: 
-#
+![Code Coverage](https://i.imgur.com/BOmxAP0.png)
 
 Once testing is completed, nyc generates html reports under the coverage folder:
-#
+![Test Results](https://i.imgur.com/IYYJaPI.png)
 
 Reference link:
 https://istanbul.js.org/
