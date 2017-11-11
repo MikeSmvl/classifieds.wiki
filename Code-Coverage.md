@@ -39,4 +39,5 @@ Example of a report produced for the coverage:
 ## References
 Link:
 https://istanbul.js.org/
+
 https://www.npmjs.com/package/nyc
