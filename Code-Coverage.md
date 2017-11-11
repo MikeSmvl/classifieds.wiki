@@ -4,6 +4,8 @@ The application uses the Istanbul and Nyc modules to produce the code coverage r
 - Istanbul is a code coverage tool for JavaScript.
 - Nyc is a command line interface for Istanbul.
 
+After detailed analysis of coverage tools, Istanbul and nyc are appropriate for nodejs applications. 
+
 Istanbul instruments the ES5 and ES2015+ JavaScript code with line counters, so that our unit-tests works well with our codebase.
 
 ## Adding the Istanbul and Nyc module
