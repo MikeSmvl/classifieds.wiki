@@ -9,3 +9,4 @@
 * [[Coding Style Sheet]]
 * [[Application Architecture]]
 * [[Unit Testing]]
+* [[Code Coverage]]
