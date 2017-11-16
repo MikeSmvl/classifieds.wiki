@@ -1,7 +1,7 @@
 ## Acceptance test #1
 
-| Test case | post ads feature |  |
+| Test case | browsing with categories |  |
 | :---:         |     :---:      |     :---:    |
-| **Precondition**  | **post an ads**     |   |
+| **Precondition**  | **search functionality**     |   |
 | **Steps** | **Expected Result**     | **Actual Result**    |
-|   1. the user can select category and subcategory for his items to post   | Item is stored in the appropriate category in the database  | as expected |
+|   1. The user should be able to look for an item just by browsing through the categories  | all the items should be filtered and the user should be able to see the items that he filtered  | pending |
