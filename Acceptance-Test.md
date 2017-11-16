@@ -8,5 +8,5 @@
 * [Acceptance Test for user story #2](https://github.com/MikeSmvl/classifieds/wiki/Acceptance-Test-user-story-%232) Browsing categories
 * [Acceptance Test for user story #3](https://github.com/MikeSmvl/classifieds/wiki/Acceptance-Test-user-story-%233) Account information
 * [Acceptance Test for user story #4](https://github.com/MikeSmvl/classifieds/wiki/Acceptance-Test-user-story-%234) Ad Posting Options & scripts
-* [Acceptance Test for user story #5]() Browsing categories
+* [Acceptance Test for user story #5](https://github.com/MikeSmvl/classifieds/wiki/Acceptance-Test-user-story-%235) Browsing categories
 * [Acceptance Test for user story #6]() Chat with seller and removal of items
