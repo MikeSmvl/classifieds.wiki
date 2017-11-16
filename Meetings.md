@@ -25,3 +25,5 @@
 * [November 02, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_11_02) Topics: Burn Down Chart for Sprint 4, Planning for Sprint 5
 * [November 03, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_11_03) Topics: Refactoring Code, Organizing User Stories, Test Cases
 * [November 10, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_11_10) Topics: Refactoring Code, Test Cases, Block Diagram
+* [November 13, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_11_13) Topics: Sprint 6, Task splitting, final presentation
+
