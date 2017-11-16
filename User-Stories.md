@@ -23,6 +23,6 @@ As a user who will post ads, I want the "post an ad" feature to have more option
 --------
 As a user, I should be able to look for an item that is specific to a category. As an example, if I put music instruments and guitar as the subcategory, I should see guitar only. Nonetheless, I want to be able to search for a specific item on the website if the item is available. It should filter all the items and shows only the search items and return nothing if the item is not available.
 
-[User Story #6](https://github.com/MikeSmvl/classifieds/issues/67) _(refactoring)_
+[User Story #6](https://github.com/MikeSmvl/classifieds/issues/67) _(refactoring and clean up)_
 --------
-Most features are now implemented. The code should now be refactored before implementing any new features. The code should be review and refactored if it is possible. Any enhancement should be considered. 
+Most features are now implemented. The code should now be refactored before implementing any new features. The code should be review and refactored/enhanced if it is possible. Any line of code that is not pertient should be removed from the project. 
