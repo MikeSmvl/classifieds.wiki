@@ -27,4 +27,5 @@
 * [November 08, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_11_08) Topics: Finding bugs, refactoring, labels
 * [November 10, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_11_10) Topics: Refactoring Code, Test Cases, Block Diagram
 * [November 13, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_11_13) Topics: Sprint 6, Task splitting, final presentation
+* [November 15, 2017](https://github.com/MikeSmvl/classifieds/wiki/2017_11_15) Topics: Sprint 5, Features, final documentation
 
