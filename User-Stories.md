@@ -23,6 +23,6 @@ As a user who will post ads, I want the "post an ad" feature to have more option
 --------
 As a user, I should be able to look for an item that is specific to a category. As an example, if I put music instruments and guitar as the subcategory, I should see guitar only. Nonetheless, I want to be able to search for a specific item on the website if the item is available. It should filter all the items and shows only the search items and return nothing if the item is not available.
 
-[User Story #6](https://github.com/MikeSmvl/classifieds/issues/67) _(chat with seller and removal of items)_
+[User Story #6](https://github.com/MikeSmvl/classifieds/issues/67) _(refactoring)_
 --------
-As a user, I should be able to contact the sellers through the website. Nonetheless, if both agreed to buy and sell the item, the seller should have the option to remove the item from his list. Thus, the item should be removed from the website and from the database. 
+Most features are now implemented. The code should now be refactored before implementing any new features. The code should be review and refactored if it is possible. Any enhancement should be considered. 
