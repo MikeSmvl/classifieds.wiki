@@ -33,4 +33,8 @@ Nonetheless, a documentation for the software should be made. Furthermore, the s
 
 [User story #8](https://github.com/MikeSmvl/classifieds/issues/77) _(Website security)_
 --------
-A hacker tried to hack the website by injection. The system should forbid such behavior.
+A hacker tried to hack the website by injection. The system should forbid such behaviour. A frontend regex that checks for script patterns should be enough to stop such attacks.
+
+[User story #9](https://github.com/MikeSmvl/classifieds/issues/77) _(Case Sensitive Searching)_
+--------
+As a user, I would like to search for ads using any case (upper, lower) and find the right ads. A backend function that makes the search and ad titles all upper or lower case should be a good fix for this.
