@@ -25,4 +25,4 @@ As a user, I should be able to look for an item that is specific to a category. 
 
 [User Story #6](https://github.com/MikeSmvl/classifieds/issues/67) _(refactoring and clean up)_
 --------
-Most features are now implemented. The code should now be refactored before implementing any new features. The code should be review and refactored/enhanced if it is possible. Any line of code that is not pertient should be removed from the project. 
+Most features are now implemented. The code should now be refactored before implementing any new features. The code should be review and refactored/enhanced if it is possible. Any line of code that is not pertinent should be removed from the project. Nonetheless, a documentation for the software should be made and a presentation. Furthermore, the search algorithms should be able to search for an item by description. 
