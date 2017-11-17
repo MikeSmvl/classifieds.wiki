@@ -28,7 +28,9 @@ As a user, I should be able to look for an item that is specific to a category. 
 Most features are now implemented. The code should now be refactored before implementing any new features. The code should be review and refactored/enhanced if it is possible. Any line of code that is not pertinent should be removed from the project.
 
 [User Story #7](https://github.com/MikeSmvl/classifieds/milestone/9) _(Documentation and search by description)_
+--------
 Nonetheless, a documentation for the software should be made. Furthermore, the search algorithms should be able to search for an item by description. 
 
 [User story #8](https://github.com/MikeSmvl/classifieds/issues/77) _(Website security)_
+-------
 A hacker tried to hack the website by injection. The system should forbid such behavior.
