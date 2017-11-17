@@ -12,4 +12,4 @@
 | :---:         |     :---:      |     :---:    |
 | **Precondition**  | **search functionality**  |   |
 | **Steps** | **Expected Result**     | **Actual Result**    |
-|   1. The user should be able to search for an item with a search bar  | all the items should be filtered and the user should be able to see the items that he filtered in the search bar  | As expected |
+|   1. The user should be able to search for an item with a search bar and return a list of searched items  | all the items should be filtered and the user should be able to see the items that he filtered in the search bar  | As expected |
