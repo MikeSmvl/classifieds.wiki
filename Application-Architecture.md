@@ -1,7 +1,9 @@
 # Architecture
 
+Our application follows the client-server architectural style.
+
 ### State Management Pattern
-Our application uses Vuex, a state management pattern, to maintain a centralized store for all the components in the application. It is based on the concept of one-way data flow.
+It uses Vuex, a state management pattern, to maintain a centralized store for all the components in the application. It is based on the concept of one-way data flow.
 
 The diagram below provides an overview of one-way data flow.
 
