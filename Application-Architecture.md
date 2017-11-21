@@ -2,6 +2,11 @@
 
 Our application follows the client-server architectural style.
 
+<img src="https://s3-us-west-1.amazonaws.com/morpheus-staging/system/spud_media/275/original/node2.jpg?1420487473" width="300" height="250">
+
+The client sends HTTP requests to the Node JS server, which processes the requests and returns a response to the client.
+More information about how Node JS handles requests can be found on its official site.
+
 ### State Management Pattern
 It uses Vuex, a state management pattern, to maintain a centralized store for all the components in the application. It is based on the concept of one-way data flow.
 
