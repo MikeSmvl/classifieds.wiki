@@ -8,7 +8,7 @@ The client sends HTTP requests to the Node JS server, which processes the reques
 More information about how Node JS handles requests can be found on its official site.
 
 ### State Management Pattern
-It uses Vuex, a state management pattern, to maintain a centralized store for all the components in the application. It is based on the concept of one-way data flow.
+Our application uses Vuex, a state management pattern, to maintain a centralized store for all the components in the application. It is based on the concept of one-way data flow.
 
 The diagram below provides an overview of one-way data flow.
 
